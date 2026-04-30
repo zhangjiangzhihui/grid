@@ -1,0 +1,9 @@
+{
+  "id": "grid-home",
+  "name": "Grid Home",
+  "description": "A configurable grid dashboard for Obsidian.",
+  "version": "0.1.0",
+  "author": "Zhang Xiaoqiu",
+  "isDesktopOnly": true,
+  "minAppVersion": "1.5.0"
+}
